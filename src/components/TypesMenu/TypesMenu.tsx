@@ -3,7 +3,7 @@ import { productTypes } from '../../constants.ts'
 
 const TypesMenu = () => {
     return (
-        <aside className="types-menu">
+        <aside className="typesMenu">
             <NavLink to="/">All</NavLink>
 
             {productTypes.map((type) => (
