@@ -65,7 +65,7 @@ const Products = () => {
             <section className="page productsContent">
                 <h2>{title}</h2>
 
-                {loading ? <p>Loading...</p> : null}
+                {loading ? <p>Loading..</p> : null}
 
                 {!loading && products.length === 0 ? (
                     <p>Products are empty</p>

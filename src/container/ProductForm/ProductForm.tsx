@@ -134,7 +134,7 @@ const ProductForm = () => {
                     </label>
 
                     <label>
-                        Picture:
+                        Pictur:
                         <input
                             type="text"
                             name="picture"
